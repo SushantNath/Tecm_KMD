@@ -1,0 +1,74 @@
+Ahls- App@..3Ap@..8
+ext-sushant.nath@ahlstrom.com
+
+SAP System: 1004835
+DS4 100- App...91
+DS4 200- App...92
+Qs4 100- App...91
+RS4
+TS4
+
+
+
+Fiori launchpad:
+Ds4:
+https://vhamods4ci.hec.ahlstrom-munksjo.com:44300/sap/bc/ui2/flp?saml2=disabled&sap-client=200&sap-language=EN#Shell-home
+
+service now:
+https://ahlstrom.service-now.com/now/nav/ui/classic/params/target/sc_req_item.do%3Fsys_id%3D3c1cc4f483064f103d88de326daad3ff%26sysparm_stack%3D%26sysparm_view%3Dservice_request%26sysparm_view_forced%3Dtrue
+
+Azure:
+https://dev.azure.com/AhlstromCorporation/Stella%20-%20Global%20Template%20and%20Pilots/_workitems/edit/56116
+
+BAS - old
+https://am-dev.authentication.eu20.hana.ondemand.com/home
+
+DS4K927245- CHG0072907-P2S-U-64527-claims management status field_01
+
+
+
+https://dev.azure.com/AhlstromCorporation/Stella%20-%20Global%20Template%20and%20Pilots/_workitems/edit/64527
+
+ target:
+          destination: TS4-DEV
+          url: http://devs4ts4:443
+          client: '200'
+        app:
+          name: ZCUSTOMERCLAIMS
+          description: Customer claims management
+          package: ZPROD01
+          transport: TS4K901732
+
+ZP2S_CDS_BA_CLAIMHEAD
+
+On selection of display claim- the selection section is autofilled based on ZP2S_Claim_HEAD
+
+https://port8080-workspaces-ws-zuk33.eu20.applicationstudio.cloud.sap/sap/opu/odata/sap/ZP2S_CLAIM_PROCESS_SRV/ZP2S_Claim_HEADSet('0000000002') 
+
+https://vhamods4ci.hec.ahlstrom-munksjo.com:44300/sap/opu/odata/sap/ZP2S_CLAIM_PROCESS_SRV/ZP2S_Claim_HEADSet?sap-client=200&$filter=(%20Claimno%20eq%20'0000001491') 
+
+https://vhamods4ci.hec.ahlstrom-munksjo.com:44300/sap/opu/odata/sap/ZP2S_CLAIM_PROCESS_SRV/ZP2S_BP_Search_Help?sap-client=200&$filter=partner%20eq%20'AH22216668'&$select=mc_name1
+
+
+Item table- 
+https://vhamods4ci.hec.ahlstrom-munksjo.com:44300/sap/opu/odata/sap/ZP2S_CLAIM_PROCESS_SRV/ZP2S_Claim_HEADSet
+
+
+CHG0072907-P2S-U-64527-claims management status field_01
+
+PID App:
+bsp- zewmpidoc
+DS4K927410- Work TR
+DS4K927201 - Cust TR
+DS4K927203
+Appid- com.sap.pidrap.zpidrap
+
+https://sapds4.hec.ahlstrom-munksjo.com/sap/opu/odata4/sap/zewm_cds_sb_pid_post_v4/srvd/sap/zewm_cds_sd_pid_post
+PIDHead
+       
+
+https://vhamods4ci.hec.ahlstrom-munksjo.com:44300/sap/opu/odata4/sap/zewm_cds_sb_pid_post_v4/srvd/sap/zewm_cds_sd_pid_post/001/$metadata
+
+
+manifest line 58-66
+line 171
