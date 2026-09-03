@@ -52,6 +52,7 @@ https://vhamods4ci.hec.ahlstrom-munksjo.com:44300/sap/opu/odata/sap/ZP2S_CLAIM_P
 
 Item table- 
 https://vhamods4ci.hec.ahlstrom-munksjo.com:44300/sap/opu/odata/sap/ZP2S_CLAIM_PROCESS_SRV/ZP2S_Claim_HEADSet
+ "$expand": "HeadtoitemNav" 
 
 
 CHG0072907-P2S-U-64527-claims management status field_01
@@ -72,3 +73,19 @@ https://vhamods4ci.hec.ahlstrom-munksjo.com:44300/sap/opu/odata4/sap/zewm_cds_sb
 
 manifest line 58-66
 line 171
+
+   "press": "com.sap.pidrap.zpidrap.ext.controller.ObjectPage.onChangeCount",
+   
+   "press": "controllerAction:com.sap.pidrap.zpidrap.ext.controller.ObjectPage.onChangeCount",
+
+
+Mantain characteristic values:
+BSP - zmaintcharacter
+ZVC_CHAR_VALUE_CHECK_SRV/
+https://vhamods4ci.hec.ahlstrom-munksjo.com:44300/sap/opu/odata/sap/ZVC_CHAR_VALUE_CHECK_SRV
+
+
+
+
+
+////////////////////////////////////////
