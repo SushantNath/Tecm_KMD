@@ -83,9 +83,47 @@ Mantain characteristic values:
 BSP - zmaintcharacter
 ZVC_CHAR_VALUE_CHECK_SRV/
 https://vhamods4ci.hec.ahlstrom-munksjo.com:44300/sap/opu/odata/sap/ZVC_CHAR_VALUE_CHECK_SRV
+file- zmaintchar
+work- DS4K927719
+
+
+/////////////////Activate Fiori apps/////////////////////
+
+
+Stock Overview 	App ID F5757   SAP_TC_GLO_LOG_COMMON  - DONE
+Stock On posting date	App Id MB1B; correction - MB5B ;   SAP_TC_PRC_IM_BE_APPS  ; S4HC_STOCPOSTDATE_MB5B_9999  ; action - displayStockForPostingDate
+Slow/Non Moving stock	App id F2137    SAP_TC_PRC_IM_COMMON , S4HC_NONMOVINGSTOCK_F2137_9999  SEMAC-displaySlowOrNonMoving
+Material Document Overview	App Id F1077   SAP_TC_PRC_IM_COMMON , S4HC_MATERIALDOCUMENT_F1077_9999 , SEMAN - displayMaterialDocuments  SEMOBJ-displaystockoverview
+Supplier 360	App Id F0354    SAP_TC_CMD_COMMON    , S4HC_SUPPLIER360_F0354_9999 , SEMobj- supplier; semact- displayFactsheet ; no tile since its factsheet
+
+S4HC_S2P_WBS_EXPENSEDATA_9999
+default_ModuleName_AppDesc_default 
+
+
+DS4K927694 - cust TR
+S4HC_S2P_STOCK_OVERVIEW_F5757_9999
 
 
 
 
 
 ////////////////////////////////////////
+
+
+order# 36304172
+
+
+importsupplierinvoice
+
+
+expense data app- all target mapping apps need to be given access.
+
+ui5projects one drive ahlstorm : 
+
+
+techm interview feedback: https://techm.ceipal.com/job_postings/feedback/?identifier=UXQzRElRT05kaWRHWXZwNTRMaTlVTnl2cWZxK05JSm1MRmQwbWlpODZ4az0=&intro_identity=UndqNEloaTN5UGt5UXFhUkRIMm45dz09&internal_review=YitLTUtyMlhzVXNNVktCSGNFYlZ3dz09&template_report_id=MWhoa1N6TDFwdmhyS1BKZlkzcnJqdz09
+
+
+
+maintain char value- ZVC_CDS_BA_COMM_GRD_GLBL_AGENT
+https://vhamods4ci.hec.ahlstrom-munksjo.com:44300/sap/opu/odata/sap/ZVC_CHAR_VALUE_CHECK_SRV/ZVC_CDS_BA_COMM_GRD_GLBL_AGENT
